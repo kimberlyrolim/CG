@@ -1,0 +1,94 @@
+# ==============================================================================
+# Unity 6 - Pastas geradas automaticamente
+# Ancoradas na raiz do repositório e na subpasta do projeto (Hobbit/Hobbit/)
+# para evitar ignorar acidentalmente pastas como Assets/.../Obj ou Build.
+# ==============================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+/Hobbit/Hobbit/[Ll]ibrary/
+/Hobbit/Hobbit/[Tt]emp/
+/Hobbit/Hobbit/[Oo]bj/
+/Hobbit/Hobbit/[Bb]uild/
+/Hobbit/Hobbit/[Bb]uilds/
+/Hobbit/Hobbit/[Ll]ogs/
+/Hobbit/Hobbit/[Uu]ser[Ss]ettings/
+/Hobbit/Hobbit/[Mm]emoryCaptures/
+/Hobbit/Hobbit/[Rr]ecordings/
+/Hobbit/Hobbit/.utmp/
+
+# Asset Store Tools, Addressables e plugins locais de IDE
+**/[Aa]ssets/[Aa]ssetStoreTools*
+**/[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+**/[Aa]ssets/[Ss]treamingAssets/aa.meta
+**/[Aa]ssets/[Ss]treamingAssets/aa/*
+**/[Aa]ssets/[Pp]lugins/Editor/JetBrains*
+
+# ==============================================================================
+# Arquivos gerados por IDEs (Visual Studio, VS Code, Rider, MonoDevelop)
+# ==============================================================================
+.vs/
+.vscode/
+.idea/
+.consulo/
+.gradle/
+ExportedObj/
+
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Metadados de arquivos gerados pelo Unity/compilação
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ==============================================================================
+# Builds, pacotes e relatórios de erro do Unity
+# ==============================================================================
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+*.stackdump
+crashlytics-build.properties
+
+# ==============================================================================
+# Arquivos temporários/backup de ferramentas 3D (ex: Blender)
+# ==============================================================================
+*.blend1
+*.blend2
+
+# ==============================================================================
+# Arquivos do Sistema Operacional (Windows / macOS)
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
